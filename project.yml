@@ -1,4 +1,3 @@
-YAML
 name: MarkhamAutoBook
 options:
   bundleIdPrefix: com.sai
@@ -22,4 +21,3 @@ targets:
         MARKETING_VERSION: "1.12"
         CURRENT_PROJECT_VERSION: "12"
         GENERATE_INFOPLIST_FILE: NO
-        CODE_SIGNING_ALLOWED: NO
