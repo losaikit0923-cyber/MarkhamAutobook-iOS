@@ -1,0 +1,23 @@
+name: MarkhamAutoBook
+options:
+  bundleIdPrefix: com.sai
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  MarkhamAutoBook:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+        excludes:
+          - Resources/**
+    resources:
+      - path: Sources/Resources
+    settings:
+      base:
+        INFOPLIST_FILE: Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.sai.markhamautobook
+        MARKETING_VERSION: "1.12"
+        CURRENT_PROJECT_VERSION: "12"
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGNING_ALLOWED: NO
