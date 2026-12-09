@@ -10,10 +10,10 @@ platform: iOS
 sources:
 - path: Sources
 excludes:
-- Resources/**
-- Info.plist
+Resources/**
+-Info.plist
 resources:
-- path:Sources/Resources
+-path: Sources/Resources
 settings:
 base:
 INFOPLIST_FILE: Sources/Info.plist
