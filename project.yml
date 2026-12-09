@@ -11,11 +11,12 @@ targets:
       - path: Sources
         excludes:
           - Resources/**
+        Info.plist
     resources:
       - path: Sources/Resources
     settings:
       base:
-        INFOPLIST_FILE: Info.plist
+        INFOPLIST_FILE: Sources/Info.plist
         PRODUCT_BUNDLE_IDENTIFIER: com.sai.markhamautobook
         MARKETING_VERSION: "1.12"
         CURRENT_PROJECT_VERSION: "12"
